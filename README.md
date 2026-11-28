@@ -52,4 +52,4 @@ Configure autenticação, variáveis e boas práticas de IaC com Terraform, Open
 
 ## 🌐 Vamos nos conectar e trocar ideias
 
-ℹ️ [LinkedIn - Emershow](https://www.linkedin.com/in/emnsilva/) | ✍️ [Medium](https://medium.com/@emershow)
+ℹ️ [LinkedIn - Emershow](https://www.linkedin.com/in/emnsilva/) | ✍🏾 [Medium](https://medium.com/@emershow) | ✍🏾 [Substack](https://emnsilva.substack.com)
